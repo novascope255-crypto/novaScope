@@ -1,0 +1,6 @@
+{
+  "name": "Home Tuition in Kathmandu",
+  "description": "Premium Home Tuition in Kathmandu, Nepal for Mathematics, Physics, and Chemistry by Teacher Abhishek. Personalized tutoring, student dashboard, demo booking, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
